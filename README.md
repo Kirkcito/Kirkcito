@@ -4,6 +4,8 @@
 
 Software Engineering student at Universidad Peruana de Ciencias Aplicadas (UPC) in Lima, Peru. I’m seeking a pre-professional internship in IT infrastructure or support. I practice network troubleshooting and document how to reproduce and verify technical issues.
 
+![Illustration of connected network devices and servers](network-banner.webp)
+
 ## Selected work
 
 - **[Vantage PMO](https://github.com/MDEPS-Team/MDEPS-report)** · Documented validation steps and results for 12 existing backend and Flutter tests in a UPC team project.
